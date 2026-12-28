@@ -1666,7 +1666,7 @@
       function boot() {
         try {
           /* DROP-IN CONFIG: Paste your Formspree or Buttondown endpoint URL below */
-          const WAITLIST_ENDPOINT = '';
+          const WAITLIST_ENDPOINT = 'https://formsubmit.co/ajax/59brimm@gmail.com';
 
           /* 1. Subtle Matrix Rain Background */
           const canvas = document.getElementById('matrix-canvas');
@@ -2100,7 +2100,7 @@
             errOut.textContent = '';
             submitBtn.disabled = true;
             submitBtn.textContent = 'Saving...';
-            const payload = { email: em, phone: waitPhone.value, tier: waitTier.value };
+            const payload = { email: em, phone: waitPhone.value, tier: waitTier.value, _subject: 'Forever Case Waitlist Signup' };
 
             if (WAITLIST_ENDPOINT) {
               try {
